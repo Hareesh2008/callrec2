@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CallRec" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#4F6EF7</item>
+        <item name="colorPrimaryVariant">#3B55D4</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">#F0F2F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
